@@ -1,4 +1,4 @@
-# Optimiseurs du deep learning, codés à la main
+﻿# Optimiseurs du deep learning, codés à la main
 
 Mini-projet pour **comprendre** les 9 algorithmes d'optimisation du cours
 *Optimisation pour l'apprentissage profond* (L. Trottier) : chacun est réécrit
@@ -140,7 +140,7 @@ Ouvrez le fichier directement, ou activez **GitHub Pages** (Settings → Pages �
 ## Installation
 
 ```bash
-git clone https://github.com/<votre-nom-utilisateur>/optimiseurs-deep-learning.git
+git clone https://github.com/bebesamueldah6-svg/optimiseurs-deep-learning.git
 cd optimiseurs-deep-learning
 python -m venv .venv && source .venv/bin/activate      # Windows : .venv\Scripts\activate
 pip install -r requirements.txt
